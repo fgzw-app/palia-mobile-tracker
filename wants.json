@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 07:21:02 UTC",
+  "updated_at": "2026-12-03 12:07:03 UTC",
   "week_id": "2026-W48",
   "villagers": [
     {
@@ -67,8 +67,20 @@
       "loc": "Fisherman Lagoon",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Silver Salmon",
           "love": false
+        },
+        {
+          "name": "Ribbontail Ray",
+          "love": false
+        },
+        {
+          "name": "Dart Eel",
+          "love": true
+        },
+        {
+          "name": "Cloudfish",
+          "love": true
         }
       ]
     },
@@ -97,8 +109,20 @@
       "loc": "Kilima Outskirts",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Mountain Morel",
           "love": false
+        },
+        {
+          "name": "Sernuk Noodle Stew",
+          "love": false
+        },
+        {
+          "name": "Jaakcat Meat",
+          "love": true
+        },
+        {
+          "name": "Hollow Jaakcat Floof",
+          "love": true
         }
       ]
     },
@@ -157,8 +181,20 @@
       "loc": "Town Hall / Stables",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Leather",
           "love": false
+        },
+        {
+          "name": "Oily Anchovy",
+          "love": false
+        },
+        {
+          "name": "Chili Oil Dumplings",
+          "love": true
+        },
+        {
+          "name": "Crimson Fangtooth",
+          "love": true
         }
       ]
     },
@@ -167,8 +203,20 @@
       "loc": "Daiya Farm",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Spice Sprouts",
           "love": false
+        },
+        {
+          "name": "Wheat Seed",
+          "love": false
+        },
+        {
+          "name": "Piksii Berries",
+          "love": true
+        },
+        {
+          "name": "Steak Dinner",
+          "love": true
         }
       ]
     },
@@ -197,8 +245,20 @@
       "loc": "Blacksmith Shop",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Muujin Meat",
           "love": false
+        },
+        {
+          "name": "Pickled Carrots",
+          "love": false
+        },
+        {
+          "name": "Ogopuu Scale",
+          "love": true
+        },
+        {
+          "name": "Swordfin Eel",
+          "love": true
         }
       ]
     },
@@ -207,8 +267,20 @@
       "loc": "Inn Upstairs",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Leather",
           "love": false
+        },
+        {
+          "name": "Heat Root",
+          "love": false
+        },
+        {
+          "name": "Heather Tea",
+          "love": true
+        },
+        {
+          "name": "Angelfish",
+          "love": true
         }
       ]
     },
@@ -217,8 +289,20 @@
       "loc": "Bahari Woods",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Knapweed",
           "love": false
+        },
+        {
+          "name": "Silk",
+          "love": false
+        },
+        {
+          "name": "Dragon's Beard Peat",
+          "love": true
+        },
+        {
+          "name": "Waveback Ogopuu Scale",
+          "love": true
         }
       ]
     },
@@ -247,8 +331,20 @@
       "loc": "Furniture Store",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Shell",
           "love": false
+        },
+        {
+          "name": "Samara",
+          "love": false
+        },
+        {
+          "name": "Pearl",
+          "love": true
+        },
+        {
+          "name": "Blueberry Pie",
+          "love": true
         }
       ]
     },
@@ -257,8 +353,20 @@
       "loc": "Bahari Bay",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Yellow Perch",
           "love": false
+        },
+        {
+          "name": "Largemouth Bass",
+          "love": false
+        },
+        {
+          "name": "Spicy Crab Fried Rice",
+          "love": true
+        },
+        {
+          "name": "Giant Kilima Stingray",
+          "love": true
         }
       ]
     },
