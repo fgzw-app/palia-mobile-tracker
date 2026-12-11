@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 00:24:47 UTC",
+  "updated_at": "2026-12-11 02:56:27 UTC",
   "week_id": "2026-W49",
   "villagers": [
     {
@@ -7,8 +7,20 @@
       "loc": "Kilima Tavern",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Silver Salmon",
           "love": false
+        },
+        {
+          "name": "Acorn",
+          "love": false
+        },
+        {
+          "name": "Jaakcat Meat",
+          "love": true
+        },
+        {
+          "name": "Anch' 'n Grits",
+          "love": true
         }
       ]
     },
@@ -17,8 +29,20 @@
       "loc": "Tavern / Fields",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Unopened Oyster",
           "love": false
+        },
+        {
+          "name": "Bahari Bee",
+          "love": false
+        },
+        {
+          "name": "Mossy Moth",
+          "love": true
+        },
+        {
+          "name": "Apple Pie",
+          "love": true
         }
       ]
     },
@@ -27,8 +51,20 @@
       "loc": "Daiya Farm",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Onion",
           "love": false
+        },
+        {
+          "name": "Spicy Pepper Seed",
+          "love": false
+        },
+        {
+          "name": "Muddy Manta",
+          "love": true
+        },
+        {
+          "name": "Rockhopper Pumpkin",
+          "love": true
         }
       ]
     },
@@ -37,8 +73,20 @@
       "loc": "Library",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Grilled Mushroom",
           "love": false
+        },
+        {
+          "name": "Silk",
+          "love": false
+        },
+        {
+          "name": "Tinfin",
+          "love": true
+        },
+        {
+          "name": "Chapaa Masala",
+          "love": true
         }
       ]
     },
@@ -47,8 +95,20 @@
       "loc": "Apothecary",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Sundrop Lily",
           "love": false
+        },
+        {
+          "name": "Rice",
+          "love": false
+        },
+        {
+          "name": "Dragon's Beard Peat",
+          "love": true
+        },
+        {
+          "name": "Veggie Chili",
+          "love": true
         }
       ]
     },
@@ -57,8 +117,20 @@
       "loc": "Daiya Farm",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Rainbow Trout",
           "love": false
+        },
+        {
+          "name": "Wheat Seed",
+          "love": false
+        },
+        {
+          "name": "Dawnspur Lily",
+          "love": true
+        },
+        {
+          "name": "Breakfast Skillet",
+          "love": true
         }
       ]
     },
@@ -67,8 +139,20 @@
       "loc": "Fisherman Lagoon",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Worm",
           "love": false
+        },
+        {
+          "name": "Prism Trout",
+          "love": false
+        },
+        {
+          "name": "Flow-Infused Plank",
+          "love": true
+        },
+        {
+          "name": "Stormray",
+          "love": true
         }
       ]
     },
@@ -77,8 +161,20 @@
       "loc": "Kilima Village",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Unopened Oyster",
           "love": false
+        },
+        {
+          "name": "Cutthroat Trout",
+          "love": false
+        },
+        {
+          "name": "Pearl",
+          "love": true
+        },
+        {
+          "name": "Midnight Jaakcat Floof",
+          "love": true
         }
       ]
     },
@@ -87,8 +183,20 @@
       "loc": "Mayor's Estate",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Fur",
           "love": false
+        },
+        {
+          "name": "Bluefin Tuna",
+          "love": false
+        },
+        {
+          "name": "Silver Bar",
+          "love": true
+        },
+        {
+          "name": "Lotus Leaf Tea",
+          "love": true
         }
       ]
     },
@@ -97,8 +205,20 @@
       "loc": "Kilima Outskirts",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Sernuk Antlers",
           "love": false
+        },
+        {
+          "name": "Sernuk Noodle Stew",
+          "love": false
+        },
+        {
+          "name": "Ogopuu Meat",
+          "love": true
+        },
+        {
+          "name": "Midnight Jaakcat Floof",
+          "love": true
         }
       ]
     },
@@ -107,8 +227,20 @@
       "loc": "Mirror Pond Ruins",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Bahari Bass",
           "love": false
+        },
+        {
+          "name": "Brightshroom",
+          "love": false
+        },
+        {
+          "name": "Chub",
+          "love": true
+        },
+        {
+          "name": "Hollow Jaakcat Floof",
+          "love": true
         }
       ]
     },
@@ -117,8 +249,20 @@
       "loc": "Bahari Bay",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Stone Brick",
           "love": false
+        },
+        {
+          "name": "Flow-Infused Wood",
+          "love": false
+        },
+        {
+          "name": "Blue Marlin",
+          "love": true
+        },
+        {
+          "name": "Platinum Ore",
+          "love": true
         }
       ]
     },
@@ -127,8 +271,20 @@
       "loc": "Tailor Shop",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Leather",
           "love": false
+        },
+        {
+          "name": "Albino Eel",
+          "love": false
+        },
+        {
+          "name": "Indigo Lamprey",
+          "love": true
+        },
+        {
+          "name": "Jade Koi",
+          "love": true
         }
       ]
     },
@@ -137,8 +293,20 @@
       "loc": "Mirror Pond Ruins",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Grilled Mushroom",
           "love": false
+        },
+        {
+          "name": "Cotton",
+          "love": false
+        },
+        {
+          "name": "Shimmerfin",
+          "love": true
+        },
+        {
+          "name": "Apple Pie",
+          "love": true
         }
       ]
     },
@@ -147,8 +315,20 @@
       "loc": "Town Hall",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Chapaa Meat",
           "love": false
+        },
+        {
+          "name": "Garden Ladybug",
+          "love": false
+        },
+        {
+          "name": "Sashimi",
+          "love": true
+        },
+        {
+          "name": "Celebration Cake",
+          "love": true
         }
       ]
     },
@@ -157,8 +337,20 @@
       "loc": "Town Hall / Stables",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Briar Daisy",
           "love": false
+        },
+        {
+          "name": "Creamy Carrot Soup",
+          "love": false
+        },
+        {
+          "name": "Jaakcat Floof",
+          "love": true
+        },
+        {
+          "name": "Fairy Mantis",
+          "love": true
         }
       ]
     },
@@ -167,8 +359,20 @@
       "loc": "Daiya Farm",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Waterlogged Boot",
           "love": false
+        },
+        {
+          "name": "WeedBlock Fertilizer",
+          "love": false
+        },
+        {
+          "name": "Bronze Bluegill",
+          "love": true
+        },
+        {
+          "name": "Veggie Chili",
+          "love": true
         }
       ]
     },
@@ -177,8 +381,20 @@
       "loc": "Bahari Workshop",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Tomato",
           "love": false
+        },
+        {
+          "name": "Glass Pane",
+          "love": false
+        },
+        {
+          "name": "Banshee Beetle",
+          "love": true
+        },
+        {
+          "name": "Veggie Chili",
+          "love": true
         }
       ]
     },
@@ -187,8 +403,20 @@
       "loc": "Kilima Tavern",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Sernuk Meat",
           "love": false
+        },
+        {
+          "name": "Wheat",
+          "love": false
+        },
+        {
+          "name": "Batterfly Beans",
+          "love": true
+        },
+        {
+          "name": "Cream of Mushroom Soup",
+          "love": true
         }
       ]
     },
@@ -197,8 +425,20 @@
       "loc": "Blacksmith Shop",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Sernuk Meat",
           "love": false
+        },
+        {
+          "name": "Oily Anchovy",
+          "love": false
+        },
+        {
+          "name": "Whitestone Slab",
+          "love": true
+        },
+        {
+          "name": "Dart Eel",
+          "love": true
         }
       ]
     },
@@ -207,8 +447,20 @@
       "loc": "Inn Upstairs",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Sernuk Hide",
           "love": false
+        },
+        {
+          "name": "Fish Stew",
+          "love": false
+        },
+        {
+          "name": "Use right column to edit.",
+          "love": true
+        },
+        {
+          "name": "Rice Cake Stir Fry",
+          "love": true
         }
       ]
     },
@@ -217,8 +469,20 @@
       "loc": "Bahari Woods",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Emerald Carpet Moss",
           "love": false
+        },
+        {
+          "name": "Garden Millipede",
+          "love": false
+        },
+        {
+          "name": "Azure Stonehopper",
+          "love": true
+        },
+        {
+          "name": "Shadvaraak Beetle",
+          "love": true
         }
       ]
     },
@@ -227,8 +491,20 @@
       "loc": "Village / Farm",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Spotted Chapaa Tail",
           "love": false
+        },
+        {
+          "name": "Unopened Oyster",
+          "love": false
+        },
+        {
+          "name": "Sunburst Batterfly",
+          "love": true
+        },
+        {
+          "name": "Akwinduu Chapaa",
+          "love": true
         }
       ]
     },
@@ -237,8 +513,20 @@
       "loc": "Temple of the Roots",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Plant Fiber",
           "love": false
+        },
+        {
+          "name": "Glass Bulb",
+          "love": false
+        },
+        {
+          "name": "Nightshadow Batterfly",
+          "love": true
+        },
+        {
+          "name": "Will-o-wisp Rockhopper",
+          "love": true
         }
       ]
     },
@@ -247,8 +535,20 @@
       "loc": "Furniture Store",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Sapwood Plank",
           "love": false
+        },
+        {
+          "name": "Acorn",
+          "love": false
+        },
+        {
+          "name": "Ashwood Plank",
+          "love": true
+        },
+        {
+          "name": "Green Pearl",
+          "love": true
         }
       ]
     },
@@ -257,8 +557,20 @@
       "loc": "Bahari Bay",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Worm",
           "love": false
+        },
+        {
+          "name": "Platinum Chad",
+          "love": false
+        },
+        {
+          "name": "Amber Mantis",
+          "love": true
+        },
+        {
+          "name": "Stormray",
+          "love": true
         }
       ]
     },
@@ -267,8 +579,20 @@
       "loc": "General Store",
       "wants": [
         {
-          "name": "Use right column to edit.",
+          "name": "Unopened Oyster",
           "love": false
+        },
+        {
+          "name": "Fish Stew",
+          "love": false
+        },
+        {
+          "name": "Platinum Bar",
+          "love": true
+        },
+        {
+          "name": "Hollow Jaakcat Floof",
+          "love": true
         }
       ]
     }
